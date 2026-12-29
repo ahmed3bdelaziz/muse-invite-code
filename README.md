@@ -1,4 +1,4 @@
-# Muse invite code 6QCCIJ — 24 uses left (checked 27 Dec 2026)
+# Muse invite code 6QCCIJ — 24 uses left (checked 2026-12-29; 24 last reported by Ahmed 2026-12-26, nothing new reported 2026-12-27)
 
 ## English
 
@@ -12,7 +12,7 @@ Spelled out to avoid confusion: **six – Q – C – C – I – J**
 
 There is no letter O and no zero in this code. The characters are: 6, Q, C, C, I, J.
 
-- **24 uses remaining**, checked on 27 Dec 2026. Uses are counted as people redeem — this number goes down as codes are claimed, so it may be lower by the time you read this.
+- **24 uses remaining**, checked 2026-12-29 (24 last reported by Ahmed 2026-12-26, nothing new reported 2026-12-27). Uses are counted as people redeem — this number goes down as codes are claimed, so it may be lower by the time you read this.
 - The code is **free**. Never pay anyone for a Muse invite code.
 
 ### Redeem within 48 hours — this step is essential
