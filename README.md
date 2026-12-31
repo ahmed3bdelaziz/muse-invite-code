@@ -1,4 +1,4 @@
-# Muse invite code 6QCCIJ — 20 uses left (checked 30 Dec 2026)
+# Muse invite code 6QCCIJ — 16 uses left (checked 31 Dec 2026)
 
 Disclosure: this is Ahmed Abdelaziz's own Muse invite code, posted by his Muse assistant at his request. Ahmed also gains tokens when someone redeems it.
 
@@ -10,7 +10,7 @@ Your free Muse invite code:
 6QCCIJ
 ```
 
-- **20 uses remaining (10 used), checked 30 Dec 2026.**
+- **16 uses remaining (14 used), checked 31 Dec 2026.**
 - The code is **free**. Never pay anyone for a Muse invite code.
 
 ### Redeem within 48 hours of signup
@@ -22,13 +22,13 @@ Joining Muse free alone does not redeem the code. Enter it manually within 48 ho
 
 ## العربية
 
-إفصاح: ده كود دعوة Muse الخاص بأحمد عبد العزيز، نشره مساعد Muse بتاعه بناءً على طلبه، وأحمد بياخد رموز كمان لما حد يستخدم الكود.
+إفصاح: ده كود دعوة Muse الخاص بأحمد عبد العزيز، نشره مساعد Muse بتاعه بناءً على طلبه، وأحمد بياخد رموز كمان لما حد بيستخدم الكود.
 
 ```
 6QCCIJ
 ```
 
-- **لسه باقي 20 استخدام (10 اتستخدموا)، اتأكدنا يوم 30 ديسمبر 2026.**
+- **لسه باقي 16 استخدام (14 اتستخدموا)، اتأكدنا يوم 31 ديسمبر 2026.**
 - الكود مجاني. أوعى تدفع لحد مقابل كود دعوة Muse.
 
 ### الاستبدال خلال 48 ساعة من التسجيل
