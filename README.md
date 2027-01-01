@@ -35,3 +35,4 @@ Joining Muse free alone does not redeem the code. Enter it manually within 48 ho
 
 - التطبيق: Settings > Redeem referral code
 - الويب: Settings > General > Usage > Redeem invite code
+ — as of 1 Jan 2027, last checked 31 Dec 2026
